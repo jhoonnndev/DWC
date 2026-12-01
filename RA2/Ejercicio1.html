@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+</body>
+<script>
+    var columnas = 10;
+    var filas = 5;
+
+    var fila = 0
+    var columna = 0;
+
+    document.write("<table border='1'>")
+
+    if(fila < filas){
+        document.write("<tr>");
+        if(columna < columnas){
+            document.write("<td>&nbsp;&nbsp;&nbsp;</td>");
+            columna++;
+        }
+        document.write("</tr>");
+        columna = 0;
+        fila++;
+    }
+    document.write("</table>")
+</script>
+</html>

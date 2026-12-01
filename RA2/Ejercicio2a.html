@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+</body>
+<script>
+    var columnas = 10;
+    var filas = 5;
+
+    document.write("<table border='1'>")
+    for(x=0;x<filas;x++){
+        document.write("<tr>");
+        for(y=0;y<columnas;y++){
+            document.write("<td>"+(x+1)+", "+(y+1)+"</td>");
+        }
+        document.write("</tr>");
+    }
+    document.write("</table>")
+</script>
+</html>

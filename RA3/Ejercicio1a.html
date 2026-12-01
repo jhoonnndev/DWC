@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+        // window.open() --> Genera una ventana nueva
+        // var subventana --> contiene el objeto window creado como subventa*na
+        var subventana = window.open("prueba.html","nueva","height=100,width=100");
+        console.log(subventana);
+
+        function cierra(){
+            // cerramos el objeto window creado como subventana
+            subventana.close();
+        }
+        function cierraPadre(){
+            // cerramos el objeto window  de la página web
+            window.close();
+        }
+    </script>
+</head>
+<body>
+<form>
+    <input type="button" value="cierra hija" onclick="cierra()">
+    <input type="button" value="cierra" onclick="cierraPadre()">
+</form>
+</body>
+</html>

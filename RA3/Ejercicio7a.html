@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+    window.onload = function () {
+
+        var cuadros = window.document.getElementsByTagName("input");
+        for (x = 0; x<cuadros.length; x++) {
+            console.log(cuadros[x].value);
+        }
+    }
+    </script>
+</head>
+<body>
+<form action="" id="Mi Form" name="Mi Form">
+    <input type="text" name="dato" id="dato" value="El dato de hoy es 10"><br>
+    <input type="text" name="data1" id="dato1" placeholder="Escribe tu nombre"><br>
+    <input type="text" name="data2" id="dato2" value = 33><br>
+</form>
+</body>
+</html>

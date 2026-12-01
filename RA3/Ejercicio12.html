@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+        window.onload = function () {
+            var miDato;
+            var miResultado = null;
+            //var miRegExp = /^[0-9]{8}[a-zA-z]$/;
+            //var miRegExp = /^[xyzXYZ][0-9]{7}[a-zA-z]$/;
+            //var miRegExp = /(^[0-9]{8}[a-zA-z]$)|(^[xyzXYZ][0-9]{7}[a-zA-z]$)/;
+            //var miRegExp = /(^\d{8}[a-zA-z]$)|(^[xyzXYZ]\d{7}[a-zA-z]$)/;
+            var miRegExp = /^[xXyYzZ0-9]\d{7}[a-zA-Z]$/
+            document.miForm.miBoton.onclick = comprobar;
+                function comprobar(){
+                    leer();
+                    procesar();
+                    escribir();
+                }
+                function leer() {
+                     miDato = document.miForm.dato.value;
+                }
+                function procesar(){
+                    if(miRegExp.test(miDato)){
+                        miResultado = "Válido"
+                    }
+                    else{
+                        miResultado = "NO válido"
+                    }
+                }
+                function escribir(){
+                    document.miForm.resultado.value = miResultado;
+                }
+        }
+    </script>
+
+</head>
+<body>
+<form name="miForm">
+Dato a validar:    <input type="text" name="dato" id="dato"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="button" name="miBoton" value="Validar"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Resultado:    <input type="text" name="resultado" id="resultado"><br>
+</form>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RA1 - EJERCICIO 2c</title>
+    <script>
+        var dato = document.miForm.ID.value;
+        function mostrarNombre(){
+            //var dato = document.miForm.ID.value;
+            alert("El formulario " + dato +" dice: " + document.miForm.nombre.value);
+        }
+    </script>
+</head>
+<body>
+<h1>RA1 - EJERCICIO 2c</h1>
+<BLOCKQUOTE>
+<form method="post" action="" id="miForm" name="miForm">
+   <table>
+   <tr><td><label>ID Formulario</label></td><td><input type="text" id="Campo0" name="ID" value="2c" disabled><br></td></tr>
+   <tr><td><label>Nombre:</label></td><td><input type="text" id="Campo1" name="nombre" placeholder="Escribe tu nombre"><br></td></tr>
+   <tr><td><label>Apellidos:</label></td><td><input type="text" id="Campo2" name="APELLIDOS" placeholder="Escribe tus apellidos"><br><br></td></tr>
+   <tr><td><label>Contraseña:</label></td><td><input type="password" id="Campo3" name="CONTRASENA" placeholder="Crea tu contraseña"><br></td></tr>
+   <tr><td><label>Mostrar Nombre:</label></td><td><input type="button" id="Campo4" name="MOSTRAR" value="Muestra el campo Nombre" onclick="mostrarNombre()"><br></td></tr>
+   </table>
+</form>
+</BLOCKQUOTE>
+
+
+</body>
+</html>
